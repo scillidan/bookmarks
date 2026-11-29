@@ -1,0 +1,11 @@
+https://ollama.com/library?q=%s ollama.com #LLM
+https://alternativeto.net/browse/search/?q=%s alternativeto.net #Opt
+https://apkpure.com/search?q=%s apkpure.com #Opt
+https://search.f-droid.org/?q=%s fdroid.org #Opt
+https://filehippo.com/search/?q=%s filehippo.com #Opt
+https://flathub.org/apps/search?q=%s flathub.org #Opt
+https://portableapps.com/search/node/%s portableapps.com #Opt
+https://ankiweb.net/shared/addons?search=%s ankiweb.net #Opt-Ext
+https://www.automa.site/marketplace?search=%s automa.site #Opt-Ext
+https://open-vsx.org/?sortBy=relevance&sortOrder=desc&search=%s open-vsx.org #Opt-Ext
+https://marketplace.visualstudio.com/search?target=VSCode&category=All%20categories&sortBy=Relevance&term=%s marketplace.visualstudio.com #Opt-Ext
