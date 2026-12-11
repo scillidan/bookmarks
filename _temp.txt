@@ -1,3 +1,4 @@
+https://github.com/jaipandya/vimninja.nvim - neovim
 https://github.com/vercel-labs/json-render - dev
 https://github.com/benjitaylor/agentation - dev
 https://github.com/fallow-rs/fallow -dev
