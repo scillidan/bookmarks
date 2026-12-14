@@ -1,3 +1,5 @@
+https://nsh.dev - dev
+https://chaos.projectdiscovery.io - api
 https://github.com/jaipandya/vimninja.nvim - neovim
 https://github.com/vercel-labs/json-render - dev
 https://github.com/benjitaylor/agentation - dev
