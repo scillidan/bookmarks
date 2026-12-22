@@ -400,7 +400,6 @@ https://samgipson.com/robots-exclusion-checker-chrome-extension - browser
 https://ruffle.rs - browser
 https://github.com/crimx/ext-saladict - browser
 https://chrome.google.com/webstore/detail/save-page-we/dhhpefjklgkmgeafimnjhojgjamoafof - browser
-https://github.com/zlwaterfield/scramble - browser
 https://chrome.google.com/webstore/detail/selection-search/gipnlpdeieaidmmeaichnddnmjmcakoe - browser
 https://github.com/frederickk/side-by-side - browser
 https://parimalam.me/pages/sideview.html - browser
