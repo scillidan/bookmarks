@@ -1,3 +1,5 @@
+https://github.com/teamtype/teamtype - neovim
+https://github.com/race604/clock-tui - tool
 https://github.com/admcpr/gh-reponark - git
 https://nsh.dev - dev
 https://chaos.projectdiscovery.io - api
