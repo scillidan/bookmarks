@@ -418,7 +418,6 @@ https://github.com/jk-oster/obsidian-search-for-web - browser
 https://github.com/bijij/ViewImage - browser
 https://github.com/wakatime/browser-wakatime - browser
 https://github.com/wallabag/wallabagger - browser
-https://wappalyzer.com - browser
 https://wikiwand.com - browser
 https://coolx10.com/window-resizer - browser
 https://xbrowsersync.org - browser
