@@ -1,10 +1,9 @@
 https://specification.website - web,document
-https://github.com/codrops - web
+https://github.com/codrops - css;js
 https://frankorz.com/merman - webapp,draw
 https://www.mulanci.org - asset
 https://defuddle.md - webapp
 https://lawsofsoftwareengineering.com - post
-https://www.reddit.com/r/commandline - rss
 https://myjetpack.tumblr.com YOU'RE ALL JUST JEALOUS OF MY JETPACK - manga
 https://www.smbc-comics.com Saturday Morning Breakfast Cereal - manga
 http://www.incidentalcomics.com INCIDENTAL COMICS - manga
