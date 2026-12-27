@@ -1,8 +1,11 @@
 https://github.com/let-def/texpresso - app,latex
 https://github.com/matthart1983/kernwatch - app,linux
+https://github.com/sigoden/argc - bash
+https://github.com/p-gen/smenu - bash
 https://origami-database.com - data
 https://www.foldnfly.com - data
 https://github.com/sachaos/viddy - docker
+https://github.com/yogthos/splat-painter - image
 https://github.com/GaParmar/img2img-turbo - img,llm
 https://github.com/heygen-com/hyperframes - llm,video
 https://github.com/pierrecomputer/pierre - web,css
