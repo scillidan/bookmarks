@@ -1,90 +1,18 @@
-https://github.com/let-def/texpresso - app,latex
-https://github.com/matthart1983/kernwatch - app,linux
-https://github.com/sigoden/argc - bash
-https://github.com/p-gen/smenu - bash
-https://origami-database.com - data
-https://www.foldnfly.com - data
-https://github.com/sachaos/viddy - docker
-https://github.com/yogthos/splat-painter - image
-https://github.com/GaParmar/img2img-turbo - img,llm
-https://github.com/heygen-com/hyperframes - llm,video
-https://github.com/pierrecomputer/pierre - web,css
-
-https://github.com/neboto/neboto-tui - srv
-https://github.com/oblien/openship - srv
-https://github.com/sambecker/exif-photo-blog - web
-https://github.com/goodreasonai/abbey - web,llm
-
-https://github.com/jo/hyperwood - 3d
-https://github.com/Stability-AI/stable-point-aware-3d - 3d
-https://github.com/lightningpixel/modly - 3d
-https://github.com/partcad/partcad - 3d
-https://github.com/earthtojake/text-to-cad - 3d,llm
-https://github.com/AvaLovelace1/BrickGPT - 3d,llm
-https://github.com/artokun/comfyui-mcp -- llm
-
-https://github.com/LingDong-/rhyme-grass-font - font
-https://github.com/LingDong-/bad-cut-font - font
-https://github.com/LingDong-/computer-grass - font
-https://github.com/LingDong-/duct-tape-font - font
-
-https://soulpotion-games.itch.io/asgards-fall - game
-https://matteo-dalessandro.itch.io/farmshoot - game
-https://ember-paw-games.itch.io/gaunt-valkyr - game
-https://korogames.itch.io/htl - game
-https://giantlight.itch.io/the-only-tower - game
-https://bilgetbd.itch.io/balls-dice-stickers - game
-https://pyrocreep.itch.io/ploink - game,godot
-https://softwool.itch.io/torecower - game,godot
-https://gitlab.gnome.org/andy128k/hearts - game,linux
-
-https://github.com/OpenLF2/OpenLF2 - game
-https://github.com/Abdess/retrobios - game
-https://github.com/sharpdev-me/SNKMD - game,love2d
-https://feofentov.itch.io/ace-of-space - game,love2d
-https://adszads.itch.io/detached - game,love2d
-https://pandaqi.itch.io/drunken-fireworks - game,love2d
-https://notexplosive.itch.io/in-the-rain - game,love2d
-https://chao.itch.io/marshal - game,love2d
-https://michaeldejong.itch.io/spaceships - game,love2d
-https://ellraiser.itch.io/synthesis - game,love2d
-https://hungrytrolls.itch.io/imperator-velis - game
-https://github.com/GBALATRO/balatro-gba - game
-
-https://manual.audacityteam.org/man/noise_reduction.html Noise Reduction - guide,audacity
-https://manual.audacityteam.org/man/alternative_noise_reduction_techniques.html Noise Gate - guide,audacity
-https://vladar.bearblog.dev/hexagonal-maps-with-inkscape-and-krita Hexagonal maps with Inkscape and Krita - guide,krita
-https://vladar.bearblog.dev/public-domain-art-preparation-monochrome Public Domain art preparation: monochrome - guide,krita
-https://vladar.bearblog.dev/public-domain-art-preparation-in-color Public Domain art preparation: in color - guide,krita
-
-https://github.com/musithang/sdrtop - hardware
-https://github.com/chungquantin/edma - hardware
-https://github.com/matheuswhite/scope-rs - hardware
-https://github.com/dorukkumkumoglu/optocamzero - hardware
-https://github.com/ScottFelder/lazymqtt - hardware
-https://github.com/tio/tio - hardware
-
-https://github.com/krisk/fuse - lib,js
-https://tympanus.net/codrops/2026/09/04/beyond-the-luminance-ramp-a-shape-aware-ascii-renderer-in-three-js - lib,js
-https://wiki.opentrafficmap.org - lib,map
-https://nsh.dev - lib,ui
-
-https://github.com/love2d-community/awesome-love2d - love2d,feed
-https://github.com/BlackMATov/evolved.lua - love2d,ecs
-https://github.com/Oval-Tutu/shove - love2d,screen
-https://github.com/Oval-Tutu/bootstrap-love2d-project - love2d,packager
-https://github.com/mikefreno/FlexLove - love2d
-https://github.com/jasonjmcghee/livelove - love2d
-https://github.com/PrismRL/prism - love2d
-
-https://typst.app/universe/package/dorodango - typst,components
-https://typst.app/universe/package/theoframe - typst,components
-https://typst.app/universe/package/riffle - typst,layout
-https://typst.app/universe/package/eskd-drafting - typst,layout
-https://typst.app/universe/package/automosaic - typst,layout
-https://typst.app/universe/package/exam-zh-next - typst,office
-https://typst.app/universe/package/exiftract - typst,photo
-https://typst.app/universe/package/numera - typst,utility
-https://typst.app/universe/package/sanity - typst,utility
-https://typst.app/universe/package/mise-en-place - typst,visualization
-https://typst.app/universe/package/vanilla-aruco - typst,visualization
+https://github.com/anirbanchakraborty-dev/swara - neovim
+https://github.com/upyesp/epher.nvim - neovim
+https://github.com/nghiant03/jove.nvim - neovim,jupyter
+https://github.com/simifalaye/minibuffer.nvim - neovim
+https://github.com/mesirendon/nvim-ghrelease - neovim
+https://github.com/Prgebish/sigil.nvim - neovim,latex
+https://github.com/FelipeKerr/rsync-paste.yazi - yazi
+https://github.com/teamtype/teamtype - neovim
+https://github.com/ga2631/csvsql.nvim - neovim
+https://github.com/SawGoD/git-screen.yazi - yazi
+https://github.com/superb-striker/retarget-link.yazi - yazi,linux
+https://github.com/daaanny90/interlinked.nvim - neovim,colorscheme
+https://github.com/johmsalas/text-case.nvim - neovim
+https://github.com/wurli/servery.nvim - neovim,session
+https://github.com/jasonjgardner/blockbench-mcp-plugin - mcp
+https://specification.website/mcp/ - mcp
+https://github.com/benjitaylor/agentation - react,ui
+https://github.com/vercel-labs/json-render - react,ui
