@@ -18,3 +18,4 @@ https://github.com/jasonjgardner/blockbench-mcp-plugin - mcp
 https://specification.website/mcp/ - mcp
 https://github.com/benjitaylor/agentation - react,ui
 https://github.com/vercel-labs/json-render - react,ui
+https://github.com/0x0funky/agent-sprite-forge - mcp
