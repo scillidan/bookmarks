@@ -1,3 +1,4 @@
+https://github.com/keysharp-org/Keysharp - keyboard
 https://github.com/anirbanchakraborty-dev/swara - neovim
 https://github.com/upyesp/epher.nvim - neovim
 https://github.com/nghiant03/jove.nvim - neovim,jupyter
@@ -10,6 +11,7 @@ https://github.com/ga2631/csvsql.nvim - neovim
 https://github.com/SawGoD/git-screen.yazi - yazi
 https://github.com/superb-striker/retarget-link.yazi - yazi,linux
 https://github.com/daaanny90/interlinked.nvim - neovim,colorscheme
+https://github.com/vague-theme/vague.nvim - neovim,colorscheme
 https://github.com/johmsalas/text-case.nvim - neovim
 https://github.com/wurli/servery.nvim - neovim,session
 https://github.com/jasonjgardner/blockbench-mcp-plugin - mcp

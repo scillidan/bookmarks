@@ -242,7 +242,7 @@ https://webextension.org/listing/screen-brightness.html - browser,chrome,firefox
 https://webextension.org/listing/allow-right-click.html - browser,chrome,firefox
 https://augmentedsteam.com - browser,chrome,firefox
 https://github.com/Ademking/BetterViewer - browser,chrome,firefox
-https://webextension.org/listing/block-site.html - browser,chrome,firefox
+https://github.com/ray-lothian/Block-Site - browser,chrome,firefox
 https://github.com/xifangczy/cat-catch - browser,chrome,firefox
 https://github.com/Cookie-AutoDelete/Cookie-AutoDelete - browser,chrome,firefox
 https://cookie-editor.cgagnier.ca - browser,chrome,firefox
