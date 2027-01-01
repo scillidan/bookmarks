@@ -1,3 +1,5 @@
+https://github.com/alaleks/zpeek - data
+https://github.com/programmersd21/lazyframe - video
 https://github.com/keysharp-org/Keysharp - keyboard
 https://github.com/anirbanchakraborty-dev/swara - neovim
 https://github.com/upyesp/epher.nvim - neovim
